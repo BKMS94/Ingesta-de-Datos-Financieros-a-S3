@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches
+.mypy_cache/
+.pytest_cache/
+.cache/
+
+# Airflow logs and files
+logs/
+airflow.db
+unittests.cfg
+airflow.cfg
+webserver_config.py
+
+# Docker
+.env
+docker-compose.override.yml
+
+# VSCode
+.vscode/
+
+# System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
