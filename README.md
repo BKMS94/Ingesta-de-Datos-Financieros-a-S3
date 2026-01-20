@@ -302,8 +302,8 @@ __pycache__/
 
 ## 📧 Contacto
 
-**Autor:** Brayan De  
-**Email:** brayan@example.com  
+**Autor:** Brayan
+**Email:** brayanmembrillo@gmail.com.com  
 **LinkedIn:** https://www.linkedin.com/in/bkms/
 
 ## 📄 Licencia
